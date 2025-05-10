@@ -15,7 +15,7 @@ For detailed information about specific components, refer to their respective wi
 
 ## System Architecture
 The application follows a client-server architecture with clear separation of concerns between frontend and backend components.
-![Overview - System Architecture](https://github.com/Keyyard/Spendee/blob/master/wiki/overview.system_architecture.png?raw=true)
+![Overview - System Architecture](medias/overview.system_architecture.png)
 
 The architecture implements several design patterns:
 * **Atomic Design** for component organization
@@ -46,7 +46,7 @@ Key backend components include:
 
 ## Transaction Data Flow
 Transactions are the core entity in Spendee. The following diagram illustrates how transaction data flows through the system.
-![Overview - Transaction Data Flow](https://github.com/Keyyard/Spendee/blob/master/wiki/overview.trasaction_flow.png?raw=true)
+![Overview - Transaction Data Flow](medias/overview.transaction_flow.png)
 
 The transaction flow demonstrates how the application maintains separation of concerns:
 1. UI components capture user input
@@ -59,7 +59,7 @@ The transaction flow demonstrates how the application maintains separation of co
 ## AI Insight Feature
 One of Spendee's key differentiators is its AI-powered financial assistant, which allows users to ask natural language questions about their finances.
 
-![Overview - AI Flow](https://github.com/Keyyard/Spendee/blob/master/wiki/overview.ai_flow.png?raw=true)
+![Overview - AI Flow](medias/overview.ai_flow.png)
 
 The AI feature workflow:
 1. User submits a natural language question

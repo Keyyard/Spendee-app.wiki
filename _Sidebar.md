@@ -1,15 +1,15 @@
-- <a href="Home.md"><strong>Overview</strong></a>
-- <a href="Frontend-Architecture/index.md"><strong>Frontend Architecture</strong></a>
+- [Overview](index.md)
+- [Frontend Architecture](Frontend-Architecture/index.md)
   - [Component System](Frontend-Architecture/Component-System.md)
   - [State Management](Frontend-Architecture/State-Management.md)
   - [Navigation & Screens](Frontend-Architecture/Navigation-Screens.md)
-- <a href="Backend-Architecture.md"><strong>Backend Architecture</strong></a>
+- [Backend Architecture](Backend-Architecture.md)
   - [API Routes & Services](Backend-Architecture/API-Routes-Services.md)
   - [Authentication & Security](Backend-Architecture/Authentication-Security.md)
   - [Database Schema](Backend-Architecture/Database-Schema.md)
-- <a href="Key-Features.md"><strong>Key Features</strong></a>
+- [Key Features](Key-Features.md)
   - [Transaction Management](Key-Features/Transaction-Management.md)
   - [Analytics & Visualization](Key-Features/Analytics-Visualization.md)
   - [AI Financial Assistant](Key-Features/AI-Financial-Assistant.md)
   - [Category Management](Key-Features/Category-Management.md)
-- <a href="Development-Testing.md"><strong>Development & Testing</strong></a>
+- [Development & Testing](Development-Testing.md)
